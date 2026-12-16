@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liquify — Sharon Chen</title>
+  <link rel="icon" href="../assets/img/cube.ico" sizes="32x32" />
+  <script src="../assets/js/analytics.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/case-study.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html#works" class="nav__logo nav__back" data-zh="← 所有作品">← All Works</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="../index.html#about" data-zh="關於">About</a></li>
+        <li><a href="../index.html#works" data-zh="作品">Works</a></li>
+        <li><a href="../index.html#contact" data-zh="聯絡">Contact</a></li>
+        <li><a href="../resume-sharonchen-en.pdf" data-href-zh="../resume-sharonchen-ch.pdf" target="_blank" rel="noopener" data-zh="履歷">CV</a></li>
+        <li class="lang-switch" id="langSwitch">
+          <button class="lang-switch__btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+            <span id="langCurrent">EN</span>
+            <svg class="lang-switch__chev" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="lang-switch__menu" id="langMenu" role="listbox" aria-label="Language">
+            <li><button class="lang-switch__opt" type="button" data-lang="en" role="option">English</button></li>
+            <li><button class="lang-switch__opt" type="button" data-lang="zh" role="option">中文</button></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="cs-hero">
+    <div class="cs-shot cs-shot--hero"><img class="cs-hero__cover" src="../assets/img/liquify/cover.webp" data-src-zh="../assets/img/liquify/cover-zh.webp" alt="Liquify — App Store screens: brushes, automatic sliders, zoom, buy-once" width="1600" height="900" /></div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="cs-overview__grid">
+        <div class="cs-overview__main">
+          <p class="label" data-zh="個人專案 — iOS">Side Project — iOS</p>
+          <h1 class="cs-title">Liquify</h1>
+          <p class="cs-lead" data-zh="一個人完成的 iOS 修圖 App——我負責設計、用 SwiftUI + Metal 開發、送上 App Store，並在地化成七種語言。接著替它埋點，讓真實的使用數據決定每一版該做什麼。">A solo-built iOS photo editor — I designed it, built it in SwiftUI + Metal, shipped it to the App Store, and localised it into seven languages. Then I instrumented it and let the usage data decide what each release should do next.</p>
+        </div>
+        <div class="cs-overview__meta">
+          <div class="cs-meta-item">
+            <p class="cs-meta__label" data-zh="角色">Role</p>
+            <p class="cs-meta__value" data-zh="設計 · 開發 · 上架 · 在地化">Design · Build · Ship · Localise</p>
+          </div>
+          <div class="cs-meta-item">
+            <p class="cs-meta__label" data-zh="平台">Platform</p>
+            <p class="cs-meta__value">iOS · SwiftUI + Metal</p>
+          </div>
+          <div class="cs-meta-item">
+            <p class="cs-meta__label" data-zh="團隊">Team</p>
+            <p class="cs-meta__value" data-zh="一人（0→1）">Solo (0→1)</p>
+          </div>
+          <div class="cs-meta-item">
+            <p class="cs-meta__label" data-zh="工具">Tools</p>
+            <p class="cs-meta__value">SwiftUI · Metal · TelemetryDeck · Figma</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 — THE BET -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cs-block">
+        <p class="label" data-zh="01 — 當初的賭注">01 — The Bet</p>
+        <h2 class="cs-section__title" data-zh="一根滑桿，其他交給 App">One Slider, the App Does the Rest</h2>
+        <p class="cs-body" data-zh="想法很單純：打開照片，App 自己找到臉，一根滑桿就能推瘦下巴或腰線——手臂、下巴、腰，大約三十秒搞定。全程在手機上跑、不上傳、原畫質存檔，買斷而不是用租的。我把整個東西做出來——Metal 液化引擎、SwiftUI 介面、五支手動筆刷和自動滑桿——然後送上 App Store。">The idea was simple: open a photo, let the app find the face on its own, and reshape a jaw or a waistline with a single slider — arms, chin, waist in about thirty seconds. Everything runs on the phone, nothing uploaded, saved at full quality, bought once rather than rented. I built the whole thing — the Metal liquify engine, the SwiftUI interface, the five manual brushes and the automatic sliders — and put it on the App Store.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGE: lifestyle -->
+  <section class="cs-screens" style="padding-top: 0;">
+    <div class="container">
+      <div class="cs-stack">
+        <div class="cs-shot"><img class="cs-screen-img" src="../assets/img/liquify/lifestyle.webp" alt="The people Liquify is for — casual, natural selfies" width="1600" height="685" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 — WHAT THE DATA SAID -->
+  <section class="section">
+    <div class="container">
+      <div class="cs-block">
+        <p class="label" data-zh="02 — 數據說的話">02 — What the Data Said</p>
+        <h2 class="cs-section__title" data-zh="我押寶的功能，不是大家在用的那個">The Feature I Bet On Wasn't the One People Used</h2>
+        <p class="cs-body" data-zh="我圍繞一個問題埋點：大家找得到自動調整嗎？答案有點刺耳。將近五分之四的使用都是直接用手動筆刷——而整個產品賭上去的自動分頁，只有大約五分之一的人會打開。不是找不到，是大家就偏好自己動手推。這讓我重新排優先序：別再把自動當主打，把手動體驗做成 App 最好的部分。">I wired up event tracking around one question: can people find the automatic adjustment? The answer was uncomfortable. Nearly four in five sessions reached for the manual brushes instead — the auto tab, the thing the whole product was built around, drew only about one in five. People weren't lost; they simply preferred to nudge things by hand. That reframed the roadmap: stop treating auto as the headline, and make the manual experience the best part of the app.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — DESIGN RESPONSE -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cs-block">
+        <p class="label" data-zh="03 — 設計上的回應">03 — Design Response</p>
+        <h2 class="cs-section__title" data-zh="讓數據決定下一版做什麼">Let the Numbers Pick the Next Release</h2>
+        <p class="cs-body" data-zh="之後每一版都在回答數據指出的問題。手動筆刷移到最前面。我把磨皮筆刷從難用的「修痘痘」工具，改成一個誠實的控制：大小決定柔化多寬，塗過頭就把筆刷調小、再刷回來。過程中有三個原則數據從沒反對：全程在手機本機（App 根本不要求讀取相簿）、匯出保留原畫質且無浮水印、買斷而不是訂閱。我也把整個 App 和商店文案在地化成七種語言，每一種都對照線上商店核過，讓文案不會跟 App 的實際功能脫節。">Each version after that answered something the data showed. Manual brushes moved to the front. I reworked the smoothing brush from a fiddly blemish tool into one honest control — size sets how wide it softens, and if you overdo it, just shrink the brush and paint it back. Along the way I kept three principles the data never argued with: everything stays on the device (the app never asks to read your library), exports keep full resolution with no watermark, and it's bought once — never a subscription. I also localised the whole app and its store listing into seven languages, checking each one against the live store so the copy never drifted from what the app actually does.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — WHERE IT IS NOW -->
+  <section class="section">
+    <div class="container">
+      <div class="cs-block">
+        <p class="label" data-zh="04 — 現在走到哪">04 — Where It Is Now</p>
+        <h2 class="cs-section__title" data-zh="已上線、持續成長，仍由數據領路">Live, Growing, Still Led by the Data</h2>
+        <p class="cs-body" data-zh="Liquify 從 2026 年十月上架至今，目前七種語言。在我追蹤的這幾週裡，每天的新安裝成長到起點的大約 2.8 倍，也已經迭代到第六輪——每一輪仍然由 funnel 顯示的事實決定，而不是我一開始的假設。對一個人的專案來說，最關鍵的紀律不是 Metal shader，而是當數據跟直覺相反時，不急著相信自己的直覺。">Liquify has been on the App Store since October 2026, now in seven languages. Over the weeks I've been tracking it, new installs a day grew to roughly 2.8× where they started, and it's on its sixth round of iteration — each one still decided by what the funnel shows rather than what I assumed at the start. For a one-person project, the discipline that's mattered most isn't the Metal shader; it's not trusting my own hunch when the data says otherwise.</p>
+        <p class="cs-body" style="margin-top: 1.5em;">
+          <a href="https://apps.apple.com/app/id6812683646" class="btn btn--primary" target="_blank" rel="noopener" data-zh="到 App Store 看看 ↗">View on the App Store ↗</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE NAV -->
+  <div class="cs-nav-cases section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cs-nav-cases__inner">
+        <a href="../index.html#works" class="btn btn--ghost" data-zh="← 所有作品">← All Works</a>
+        <a href="fubon.html" class="cs-nav-cases__next">
+          <span data-zh="下一個案例">Next Case</span>
+          <strong>Fubon Financial →</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy" data-zh="© 2025 Sharon Chen. 版權所有。">© 2025 Sharon Chen. All rights reserved.</p>
+      <p class="footer__craft" data-zh="用好奇心、HTML 和 Claude Code 寫成。">Made with curiosity, HTML, and Claude Code.</p>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.cs-block, .cs-screens, .cs-overview__main, .cs-overview__meta');
+    revealEls.forEach((el, i) => {
+      el.classList.add('reveal');
+      if (i % 2 === 1) el.classList.add('reveal-delay-1');
+    });
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  </script>
+  <script src="../assets/js/i18n.js"></script>
+
+</body>
+</html>
