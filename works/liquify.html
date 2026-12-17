@@ -16,8 +16,10 @@
     .section { padding: 60px 0; }
     .cs-hero + .section { padding-top: 36px; }
     .cs-screens { padding: 22px 0; }
-    /* centered phone-sized demo video */
-    .cs-phone { max-width: 300px; margin: 0 auto; }
+    /* in-app demo videos, three across */
+    .cs-demos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .cs-demos .cs-shot { border-radius: 18px; }
+    @media (max-width: 560px) { .cs-demos { gap: 8px; } .cs-demos .cs-shot { border-radius: 12px; } }
   </style>
 </head>
 <body>
@@ -124,8 +126,10 @@
   <!-- VIDEO: in-app demo -->
   <section class="cs-screens" style="padding-top: 0;">
     <div class="container">
-      <div class="cs-phone">
-        <div class="cs-shot is-loaded"><video class="cs-screen-img" src="../assets/video/liquify/demo.mp4" poster="../assets/img/liquify/demo-poster.webp" width="540" height="960" autoplay muted loop playsinline preload="metadata" aria-label="Editing a photo in Liquify (screen recording)"></video></div>
+      <div class="cs-demos">
+        <div class="cs-shot is-loaded"><video class="cs-screen-img" src="../assets/video/liquify/demo.mp4" poster="../assets/img/liquify/demo-poster.webp" width="540" height="960" autoplay muted loop playsinline preload="metadata" aria-label="Reshaping a face with the brushes"></video></div>
+        <div class="cs-shot is-loaded"><video class="cs-screen-img" src="../assets/video/liquify/demo2.mp4" poster="../assets/img/liquify/demo2-poster.webp" width="480" height="854" autoplay muted loop playsinline preload="metadata" aria-label="Slimming an arm with the Push brush"></video></div>
+        <div class="cs-shot is-loaded"><video class="cs-screen-img" src="../assets/video/liquify/demo3.mp4" poster="../assets/img/liquify/demo3-poster.webp" width="480" height="854" autoplay muted loop playsinline preload="metadata" aria-label="Smoothing skin"></video></div>
       </div>
     </div>
   </section>
