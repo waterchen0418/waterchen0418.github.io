@@ -11,6 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/case-study.css" />
+  <style>
+    /* this page: tighter vertical rhythm between sections */
+    .section { padding: 60px 0; }
+    .cs-hero + .section { padding-top: 36px; }
+    .cs-screens { padding: 22px 0; }
+    /* centered phone-sized demo video */
+    .cs-phone { max-width: 300px; margin: 0 auto; }
+  </style>
 </head>
 <body>
 
@@ -109,6 +117,15 @@
         <p class="label" data-zh="02 — 數據驅動設計">02 — Data-Driven Design</p>
         <h2 class="cs-section__title" data-zh="跟著使用者實際的用法走">I Followed What People Actually Did</h2>
         <p class="cs-body" data-zh="Liquify 可以自動幫你修臉，也可以自己動手修。上線後我看得到大家選的是哪一種——結果多數人偏好自己動手，用自動的少很多。原本我以為自動會是主角，數據卻說相反。於是我重新定義了產品定位與方向，把手動工具變成 App 的重點。">Liquify can reshape a face automatically, or you can do it by hand. Once it was live, I could see which one people chose — and most of them preferred doing it by hand, far more than the automatic mode. I'd assumed auto would be the star; the data said otherwise. So I redefined the product's positioning and direction, making the hand tools the heart of the app.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO: in-app demo -->
+  <section class="cs-screens" style="padding-top: 0;">
+    <div class="container">
+      <div class="cs-phone">
+        <div class="cs-shot is-loaded"><video class="cs-screen-img" src="../assets/video/liquify/demo.mp4" poster="../assets/img/liquify/demo-poster.webp" width="540" height="960" autoplay muted loop playsinline preload="metadata" aria-label="Editing a photo in Liquify (screen recording)"></video></div>
       </div>
     </div>
   </section>
