@@ -15,6 +15,13 @@
     /* this page: tighter vertical rhythm between sections */
     .section { padding: 60px 0; }
     .cs-hero + .section { padding-top: 36px; }
+    /* hero: cover stays centered, its cream backdrop bleeds full-width */
+    .cs-hero { background: #f6f1e7; padding-bottom: 40px; }
+    .cs-hero .cs-shot--hero { border-radius: 0; overflow: visible; }
+    @media (max-width: 768px) {
+      .cs-hero { padding-bottom: 28px; }
+      .cs-hero .cs-shot--hero { width: calc(100% - 40px); border-radius: 0; }
+    }
     .cs-screens { padding: 22px 0; }
     /* in-app demo videos, three across */
     .cs-demos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
