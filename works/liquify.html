@@ -52,7 +52,7 @@
         <div class="cs-overview__main">
           <p class="label" data-zh="個人專案 — iOS">Side Project — iOS</p>
           <h1 class="cs-title">Liquify</h1>
-          <p class="cs-lead" data-zh="我一個人做的 iOS 修圖 App，從設計、用 SwiftUI + Metal 寫程式，到以七種語言上架 App Store。上線以後我看大家實際怎麼用，再照那個做每一版更新。">An iOS photo editor I made on my own — designed it, wrote it in SwiftUI + Metal, and put it on the App Store in seven languages. Once it was live, I watched how people actually used it and built each update around that.</p>
+          <p class="cs-lead" data-zh="一個我從 0 到 1 獨力設計並上架的修圖 App，七種語言、已在 App Store 上線。大約兩個月累積 10,000+ 下載、200+ 付費用戶，而且每一版都依使用者的真實行為來設計。">A photo-reshaping app I designed and shipped end to end — 0→1, solo, live on the App Store in seven languages. In about two months it passed 10,000 downloads and 200 paying users, and every release was designed around how people actually used it.</p>
         </div>
         <div class="cs-overview__meta">
           <div class="cs-meta-item">
@@ -86,9 +86,9 @@
   <section class="section" style="padding-top: 0;">
     <div class="container">
       <div class="cs-block">
-        <p class="label" data-zh="01 — 當初的賭注">01 — The Bet</p>
-        <h2 class="cs-section__title" data-zh="一根滑桿就搞定">The Idea: One Slider Does It</h2>
-        <p class="cs-body" data-zh="打開照片，App 自己找到臉，一根滑桿就能把下巴或腰推瘦一點。照片不會離開手機，畫質原封不動，而且是買斷。這些我全部自己寫：Metal 的液化引擎、SwiftUI 介面、五支手動筆刷，還有自動滑桿。">Open a photo, the app finds the face by itself, and one slider slims a chin or a waist. Nothing leaves your phone, the photo stays full quality, and you pay once. I wrote every part of it myself: the Metal liquify engine, the SwiftUI interface, the five manual brushes, and the auto sliders.</p>
+        <p class="label" data-zh="01 — 產品定位">01 — The Product</p>
+        <h2 class="cs-section__title" data-zh="一個明確的產品定位">A Clear Product Bet</h2>
+        <p class="cs-body" data-zh="我想把「修圖」做成一個很簡單的動作：打開照片，一根滑桿就能把下巴或腰推瘦一點。我定了兩個貫穿全案的產品決策——全程在手機本機處理、照片不離開手機，以及買斷制而非訂閱。這兩點成了整個 App 設計的定位主軸。">I set out to make reshaping a photo feel like one simple move: open a photo, and a single slider slims a chin or a waist. Two product decisions shaped everything else — it runs entirely on the device so photos never leave the phone, and it's a one-time purchase rather than a subscription. Those became the positioning the whole app was designed around.</p>
       </div>
     </div>
   </section>
@@ -106,9 +106,9 @@
   <section class="section">
     <div class="container">
       <div class="cs-block">
-        <p class="label" data-zh="02 — 數據說的話">02 — What the Data Said</p>
-        <h2 class="cs-section__title" data-zh="我押寶的功能，大家沒在用">People Skipped the Part I Built It Around</h2>
-        <p class="cs-body" data-zh="我加了埋點，只想知道一件事：到底有沒有人找到自動模式？結果幾乎沒有。大家一進來就用手動筆刷，會打開自動分頁的大概只有五分之一。不是藏起來讓人找不到，是大家本來就想自己動手推。所以我不再主打自動，把力氣放回筆刷上。">I added tracking to answer one thing: were people even finding the auto mode? Mostly they weren't. They went straight to the manual brushes, and only about one in five ever opened the auto tab. It wasn't hidden; people just wanted to push things around by hand. So I stopped selling auto as the main feature and put the work into the brushes.</p>
+        <p class="label" data-zh="02 — 用數據做設計">02 — Designing with Data</p>
+        <h2 class="cs-section__title" data-zh="用真實行為決定優先序">I Let Real Behavior Set the Priorities</h2>
+        <p class="cs-body" data-zh="我替 App 埋點，追蹤大家實際怎麼操作。數據很清楚：多數人用手動筆刷自己推，會打開自動模式的只有大約五分之一。於是我依照大家真正會用的功能重排介面，把手動工具往前帶，不再主打自動。之後每一版，都是在回答 funnel 指出的某個具體問題。">I instrumented the app and tracked how people moved through it. The data was clear: most users reshaped by hand with the manual brushes, while only about one in five opened the automatic mode. So I reprioritised the interface around what people actually reached for — manual tools came forward, and I stopped leading with the auto feature. From there, each release answered a specific question the funnel raised.</p>
       </div>
     </div>
   </section>
@@ -117,9 +117,9 @@
   <section class="section" style="padding-top: 0;">
     <div class="container">
       <div class="cs-block">
-        <p class="label" data-zh="03 — 設計上的回應">03 — Design Response</p>
-        <h2 class="cs-section__title" data-zh="每一版都照數字走">Every Update Followed the Numbers</h2>
-        <p class="cs-body" data-zh="之後每一版都在修數據指出的問題。手動筆刷往前擺。磨皮筆刷也整個重做：舊的在那邊喬痘痘，新的是你塗到哪裡就柔化到哪裡，塗過頭就把筆刷調小、再塗回來。有幾件我一直沒動：全程在手機上跑、不讀你的相簿，匯出保留原畫質也不加浮水印，還有它是買斷，不是訂閱。">After that, each version fixed something the data pointed at. The manual brushes moved up front. I rebuilt the smoothing brush too: the old one fussed over blemishes, the new one softens wherever you paint, and if you go too far you make the brush smaller and paint it back. A few things I kept no matter what: it all runs on your phone and never reads your library, exports stay full resolution with no watermark, and you buy it once instead of subscribing.</p>
+        <p class="label" data-zh="03 — 設計決策">03 — Design Decisions</p>
+        <h2 class="cs-section__title" data-zh="讓它更好用的設計決策">Decisions That Made It Better to Use</h2>
+        <p class="cs-body" data-zh="我把手動筆刷移到最前，並把磨皮工具重新設計成一個好預期的控制：塗抹就柔化，把筆刷調小就能收回來。我守住讓它與眾不同的產品原則：本機隱私、原畫質無浮水印匯出、買斷制。同時把整個體驗設計並在地化成七種語言，讓每個商店文案都和 App 的實際功能一致。">I moved the manual brushes to the front and redesigned the smoothing tool into one predictable control: paint to soften, shrink the brush to pull it back. I held the product principles that set it apart — on-device privacy, full-resolution exports with no watermark, one-time purchase. And I designed and localised the whole experience across seven languages, keeping every store listing in step with what the app actually does.</p>
       </div>
     </div>
   </section>
@@ -128,9 +128,9 @@
   <section class="section">
     <div class="container">
       <div class="cs-block">
-        <p class="label" data-zh="04 — 現在走到哪">04 — Where It Is Now</p>
-        <h2 class="cs-section__title" data-zh="現在的狀況">Where It's At Now</h2>
-        <p class="cs-body" data-zh="2026 年十月上架到現在，七種語言，改到第六輪。每一輪都是看大家實際怎麼用才決定的。我一開始的假設錯了不少，是有埋點才抓得到。">On the App Store since October 2026, in seven languages, now on the sixth round of changes. Every round came from watching what people actually did in the app. A fair bit of what I assumed at the start turned out wrong, and the tracking is the only reason I noticed.</p>
+        <p class="label" data-zh="04 — 成果">04 — Impact</p>
+        <h2 class="cs-section__title" data-zh="已上線、持續成長、有人買單">Shipped, Growing, and Paid For</h2>
+        <p class="cs-body" data-zh="大約兩個月內，Liquify 突破 10,000 下載與 200 位付費用戶，每日新安裝持續成長，前後經過六個版本——全部由我一個人設計、開發並上架。它實際證明了我能把一個產品，從想法做到有人付費、且由數據驅動的體驗。">In roughly two months, Liquify passed 10,000 downloads and 200 paying users, with daily installs still climbing, across six releases — all designed, built and shipped by one person. It's working proof that I can take a product from an idea to a paid, data-informed experience on my own.</p>
         <p class="cs-body" style="margin-top: 1.5em;">
           <a href="https://apps.apple.com/app/id6812683646" class="btn btn--primary" target="_blank" rel="noopener" data-zh="到 App Store 看看 ↗">View on the App Store ↗</a>
         </p>
