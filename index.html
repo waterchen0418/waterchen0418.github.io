@@ -67,9 +67,11 @@
         <video
           class="hero__video"
           id="heroVideo"
-          src="hero-seedance.mp4"
           autoplay muted loop playsinline preload="auto"
-        ></video>
+        >
+          <source src="hero-seedance-hq.mp4" type="video/mp4" media="(min-width: 901px)" />
+          <source src="hero-seedance.mp4" type="video/mp4" />
+        </video>
         <div class="hero__overlay" id="heroOverlay"></div>
       </div>
 
