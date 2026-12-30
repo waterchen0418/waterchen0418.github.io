@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/kv-scroll.css" />
 </head>
 <body>
 
@@ -72,6 +73,8 @@
         <div class="hero__overlay" id="heroOverlay"></div>
       </div>
 
+      <div class="kv-bignum" aria-hidden="true">01</div>
+
       <!-- Chapter panels -->
       <div class="hero__chapters">
 
@@ -109,8 +112,9 @@
             <span class="chapter-badge__num">02</span>
             <span class="chapter-badge__label" data-zh="數據分析">Data Analysis</span>
           </div>
-          <h2 class="hero__chapter-title" data-zh="用數據說話<br/>讓設計有策略">Let data<br/>shape<br/>strategy</h2>
+          <h2 class="hero__chapter-title" data-zh="用數據說話，<br/>讓設計有策略">Let data <br/>shape <br/>strategy</h2>
           <p class="hero__chapter-sub" data-zh="數據不只是驗證，更是方向。">Data isn't just validation — it's direction.</p>
+          <div class="kv-axis" aria-hidden="true"></div>
           <ul class="chapter-tags">
             <li data-zh="可用性測試">Usability Testing</li>
             <li data-zh="漏斗分析">Funnel Analysis</li>
@@ -135,6 +139,21 @@
         </div>
 
       </div>
+
+      <!-- Chapter 03 redlines (sizes are filled in from the real frame) -->
+      <div class="kv-redline" aria-hidden="true">
+        <i class="kv-corner"></i><i class="kv-corner"></i><i class="kv-corner"></i><i class="kv-corner"></i>
+        <div class="kv-dim kv-dim--w"></div><div class="kv-dim kv-dim--h"></div>
+        <span class="kv-dim__label kv-dim__label--w"></span><span class="kv-dim__label kv-dim__label--h"></span>
+      </div>
+
+      <!-- Ruler: chapter navigation -->
+      <nav class="kv-ruler" aria-label="KV chapters">
+        <button class="kv-ruler__stop" type="button" aria-label="01 Creativity">01</button>
+        <button class="kv-ruler__stop" type="button" aria-label="02 Data Analysis">02</button>
+        <button class="kv-ruler__stop" type="button" aria-label="03 Design Output">03</button>
+        <span class="kv-ruler__marker" aria-hidden="true"></span>
+      </nav>
 
       <!-- Right: progress indicator -->
       <nav class="chapter-nav" aria-label="Chapters">
@@ -417,6 +436,9 @@
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/kv-scroll.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/boba-banner.js"></script>

@@ -90,6 +90,7 @@ function triggerZoom(chapter) {
 }
 
 function tick() {
+  if (document.documentElement.classList.contains('kv-scroll')) return; // kv-scroll.js drives the KV
   const progress = getScrollProgress();
   const chapter  = getActiveChapter(progress);
 
