@@ -1,7 +1,7 @@
 /* =============================================
    KV SCROLL CHAPTERS (trial)
    One video, one "window": the window morphs from full-bleed into a tilted
-   photo (01), a wide strip (02) and a redlined frame (03) as you scroll.
+   photo (01), a wide strip (02) and a measured frame (03) as you scroll.
    If GSAP fails to load, nothing here runs and main.js keeps the old zoom KV.
    ============================================= */
 (function () {
@@ -25,17 +25,17 @@
       intro: { x: 0,     y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .5,  cy: .5,  f: 1,   ov: 1 },
       c1:    { x: -.05,  y: .17, w: .5,  h: .68, ry: 20, rz: -3, r: 16, cx: .19, cy: .58, f: .36, ov: 0 },
       c1b:   { ry: 9, rz: -1, f: .32 },
-      c2:    { x: 0,     y: .13, w: .92, h: .36, ry: 0,  rz: 0,  r: 0,  cx: .42, cy: .6,  f: .62, ov: 0 },
+      c2:    { x: -.03,  y: .13, w: .95, h: .36, ry: 0,  rz: 0,  r: 16, cx: .42, cy: .6,  f: .62, ov: 0 },
       c2b:   { cx: .58 },
-      c3:    { x: .52,   y: .21, w: .34, h: .58, ry: 0,  rz: 0,  r: 2,  cx: .82, cy: .5,  f: .3,  ov: 0 }
+      c3:    { x: .52,   y: .21, w: .34, h: .58, ry: 0,  rz: 0,  r: 16, cx: .82, cy: .5,  f: .3,  ov: 0 }
     },
     mobile: {
       intro: { x: 0,     y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .45, cy: .5,  f: 1,   ov: 1 },
-      c1:    { x: -.1,   y: .12, w: .9,  h: .36, ry: 18, rz: -3, r: 12, cx: .19, cy: .58, f: .36, ov: 0 },
+      c1:    { x: -.1,   y: .12, w: .9,  h: .36, ry: 18, rz: -3, r: 16, cx: .19, cy: .58, f: .36, ov: 0 },
       c1b:   { ry: 8, rz: -1, f: .32 },
-      c2:    { x: 0,     y: .13, w: 1,   h: .28, ry: 0,  rz: 0,  r: 0,  cx: .42, cy: .6,  f: .4,  ov: 0 },
+      c2:    { x: -.06,  y: .13, w: 1,   h: .28, ry: 0,  rz: 0,  r: 16, cx: .42, cy: .6,  f: .4,  ov: 0 },
       c2b:   { cx: .56 },
-      c3:    { x: .14,   y: .15, w: .76, h: .32, ry: 0,  rz: 0,  r: 2,  cx: .83, cy: .5,  f: .36, ov: 0 }
+      c3:    { x: .14,   y: .15, w: .76, h: .28, ry: 0,  rz: 0,  r: 16, cx: .83, cy: .5,  f: .36, ov: 0 }
     }
   };
   /* Timeline positions (total 10): when each chapter is settled, for the ruler buttons */
@@ -97,23 +97,25 @@
     // Intro -> 01: the KV folds down into a tilted photo, tags float up like crystals
     hide('#panelIntro', .6);
     morph(L.c1, .8, 1.4);
-    show('.kv-bignum', { y: 60 }, 1.5, .8);
+    show('.kv-bignum--1', { y: 60 }, 1.5, .8);
     show(text('#panel01'), { y: 40 }, 1.7, .6, .1);
     show('#panel01 .chapter-tags li', { y: 90 }, 2, .7, .12);
     show('.kv-ruler', { x: 20 }, 1.4);
     drift(L.c1b, 2.2, 1.6);
-    hide('#panel01', 3.7); hide('.kv-bignum', 3.7);
+    hide('#panel01', 3.7); hide('.kv-bignum--1', 3.7);
 
     // 01 -> 02: photo flattens into a strip that pans along the line; the axis draws itself
     morph(L.c2, 3.8, 1.4);
+    show('.kv-bignum--2', { y: 60 }, 4.5, .8);
     show(text('#panel02'), { y: 40 }, 4.7, .6, .1);
     tl.fromTo('.kv-axis', { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: 'none' }, 4.9);
     show('#panel02 .chapter-tags li', { y: 12 }, 5.05, .35, .35);
     drift(L.c2b, 5.2, 1.5);
-    hide('#panel02', 6.6);
+    hide('#panel02', 6.6); hide('.kv-bignum--2', 6.6);
 
     // 02 -> 03: strip squares up into a frame, then gets redlined
     morph(L.c3, 6.7, 1.3);
+    show('.kv-bignum--3', { y: 60 }, 7.3, .8);
     show(text('#panel03'), { y: 40 }, 7.5, .6, .1);
     show('#panel03 .chapter-tags, #panel03 .hero__cta', { y: 24 }, 7.9, .5, .1);
     show('.kv-corner', {}, 8, .2);
