@@ -17,6 +17,7 @@
   position: absolute; top: 0; left: 0;
   width: 1600px; height: 900px; max-width: none;
   object-fit: fill; transform-origin: 0 0; transition: none;
+  will-change: auto; /* let the browser re-rasterise at the scaled size instead of stretching a 1600px layer */
 }
 
 /* Panels: each chapter owns the whole viewport and places its own text */
@@ -40,7 +41,7 @@
 }
 .kv-scroll .kv-bignum { display: block; }
 .kv-bignum--1 { right: 9%; top: 9%; }
-.kv-bignum--2 { right: 9%; top: 48%; }
+.kv-bignum--2 { right: var(--kv-inset); top: 52%; }
 .kv-bignum--3 { right: 54%; top: 9%; }
 .kv-scroll #panel01 { padding-left: 55%; padding-right: var(--kv-inset); }
 .kv-scroll #panel01 .chapter-tags { gap: 14px 12px; margin: 8px 0 0; max-width: 340px; }
@@ -50,7 +51,7 @@
 .kv-scroll #panel01 .chapter-tags li:nth-child(3) { rotate: 2deg; translate: 28px 4px; }
 
 /* 02 — axis; the three methods are its data points */
-.kv-scroll #panel02 { justify-content: flex-start; padding: 54vh var(--kv-inset) 0; }
+.kv-scroll #panel02 { justify-content: flex-start; padding: 58vh var(--kv-inset) 0; }
 .kv-scroll #panel02 .hero__chapter-title br { display: none; }
 .kv-axis {
   position: absolute; bottom: 13vh; left: var(--kv-inset); right: var(--kv-inset);
@@ -125,7 +126,8 @@
 @media (max-width: 900px) {
   .kv-scroll .kv-ruler { display: none; }
   .kv-bignum { right: 5%; top: 49%; }
-  .kv-bignum--2 { top: 41%; }
+  .kv-bignum--1 { top: 14%; }
+  .kv-bignum--2 { right: 5%; top: 42%; }
   .kv-bignum--3 { top: 45%; }
   .kv-scroll #panel01, .kv-scroll #panel02, .kv-scroll #panel03 {
     padding: 54vh 24px 0; justify-content: flex-start;

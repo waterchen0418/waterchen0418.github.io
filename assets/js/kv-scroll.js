@@ -21,21 +21,22 @@
   /* x y w h: window, as fractions of the viewport. ry rz: tilt. r: corner radius.
      cx cy: point of the video to centre on. f: share of the video's width that is visible. */
   const LAYOUT = {
+    // Crops keep each machine whole: jar + claw (01), the full line (02), arm + press (03)
     desktop: {
-      intro: { x: 0,     y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .5,  cy: .5,  f: 1,   ov: 1 },
-      c1:    { x: -.05,  y: .17, w: .5,  h: .68, ry: 20, rz: -3, r: 16, cx: .19, cy: .58, f: .36, ov: 0 },
-      c1b:   { ry: 9, rz: -1, f: .32 },
-      c2:    { x: -.03,  y: .13, w: .95, h: .36, ry: 0,  rz: 0,  r: 16, cx: .42, cy: .6,  f: .62, ov: 0 },
-      c2b:   { cx: .58 },
-      c3:    { x: .52,   y: .21, w: .34, h: .58, ry: 0,  rz: 0,  r: 16, cx: .82, cy: .5,  f: .3,  ov: 0 }
+      intro: { x: 0,    y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .5,   cy: .5,  f: 1,   ov: 1 },
+      c1:    { x: .1,   y: .14, w: .36, h: .74, ry: 20, rz: -4, r: 16, cx: .195, cy: .47, f: .41, ov: 0 },
+      c1b:   { ry: 9, rz: -2, f: .385 },
+      c2:    { x: .1,   y: .12, w: .8,  h: .42, ry: 0,  rz: 0,  r: 16, cx: .5,   cy: .57, f: .7,  ov: 0 },
+      c2b:   { f: .86 },
+      c3:    { x: .52,  y: .21, w: .34, h: .58, ry: 0,  rz: 0,  r: 16, cx: .81,  cy: .48, f: .36, ov: 0 }
     },
     mobile: {
-      intro: { x: 0,     y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .45, cy: .5,  f: 1,   ov: 1 },
-      c1:    { x: -.1,   y: .12, w: .9,  h: .36, ry: 18, rz: -3, r: 16, cx: .19, cy: .58, f: .36, ov: 0 },
-      c1b:   { ry: 8, rz: -1, f: .32 },
-      c2:    { x: -.06,  y: .13, w: 1,   h: .28, ry: 0,  rz: 0,  r: 16, cx: .42, cy: .6,  f: .4,  ov: 0 },
-      c2b:   { cx: .56 },
-      c3:    { x: .14,   y: .15, w: .76, h: .28, ry: 0,  rz: 0,  r: 16, cx: .83, cy: .5,  f: .36, ov: 0 }
+      intro: { x: 0,    y: 0,   w: 1,   h: 1,   ry: 0,  rz: 0,  r: 0,  cx: .45,  cy: .5,  f: 1,   ov: 1 },
+      c1:    { x: .065, y: .12, w: .62, h: .38, ry: 18, rz: -4, r: 16, cx: .195, cy: .47, f: .41, ov: 0 },
+      c1b:   { ry: 8, rz: -2, f: .385 },
+      c2:    { x: .065, y: .13, w: .87, h: .28, ry: 0,  rz: 0,  r: 16, cx: .5,   cy: .57, f: .36, ov: 0 },
+      c2b:   { f: .43 },
+      c3:    { x: .14,  y: .15, w: .7,  h: .28, ry: 0,  rz: 0,  r: 16, cx: .81,  cy: .48, f: .38, ov: 0 }
     }
   };
   /* Timeline positions (total 10): when each chapter is settled, for the ruler buttons */
@@ -108,7 +109,7 @@
     drift(L.c1b, 2.2, 1.6);
     hide('#panel01', 3.7); hide('.kv-bignum--1', 3.7);
 
-    // 01 -> 02: photo flattens into a strip that pans along the line; the axis draws itself
+    // 01 -> 02: photo flattens into a strip that pulls back to reveal the whole line; the axis draws itself
     morph(L.c2, 3.8, 1.4);
     show('.kv-bignum--2', { y: 60 }, 4.5, .8);
     show(text('#panel02'), { y: 40 }, 4.7, .6, .1);
