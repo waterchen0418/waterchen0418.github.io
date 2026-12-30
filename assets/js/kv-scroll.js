@@ -71,7 +71,11 @@
       defaults: { ease: 'power2.inOut' },
       onUpdate: render,
       scrollTrigger: {
-        trigger: hero, start: 'top top', end: 'bottom bottom',
+        trigger: hero,
+        // Absolute layout positions, not 'top top': the site's scroll-behavior: smooth makes
+        // ScrollTrigger mis-measure when it refreshes mid-page (reload or resize while scrolled)
+        start: () => hero.offsetTop,
+        end: () => hero.offsetTop + hero.offsetHeight - window.innerHeight,
         scrub: reduce ? true : 0.6,
         onRefresh: () => { measure(); render(); },
         onUpdate: self => {
